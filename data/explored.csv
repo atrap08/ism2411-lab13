@@ -1,0 +1,9 @@
+date,region,product,revenue,quantity,per_unit
+2024-01-01,North,Widget A,120.50,10,12.05
+2024-01-01,South,Widget B,85.00,5,17.0
+2024-01-02,East,Widget A,210.00,15,14.0
+2024-01-02,South,Widget C,45.00,3,15.0
+2024-01-03,West,Widget B,150.00,12,12.5
+2024-01-03,North,Widget C,95.00,8,11.875
+2024-01-04,South,Widget A,300.00,20,15.0
+2024-01-04,East,Widget B,60.00,4,15.0
